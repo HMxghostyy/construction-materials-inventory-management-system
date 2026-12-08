@@ -1,0 +1,218 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Red Clay Bricks",
+      "category": "Bricks",
+      "quantity": 14,
+      "unit": "Pieces",
+      "price": 10,
+      "minimum": 1000,
+      "cost": 0,
+      "direction": "in",
+      "reason": "Purchase"
+    },
+    {
+      "id": 2,
+      "name": "Cement Blocks",
+      "category": "Blocks",
+      "quantity": 450,
+      "unit": "Pieces",
+      "price": 55,
+      "minimum": 100
+    },
+    {
+      "id": 3,
+      "name": "OPC Cement",
+      "category": "Cement",
+      "quantity": 80,
+      "unit": "Bags",
+      "price": 390,
+      "minimum": 20
+    },
+    {
+      "id": 4,
+      "name": "M Sand",
+      "category": "Aggregates",
+      "quantity": 5,
+      "unit": "Tonnes",
+      "price": 1800,
+      "minimum": 10
+    },
+    {
+      "id": 5,
+      "name": "Solid Concrete Blocks",
+      "category": "Blocks",
+      "quantity": 150,
+      "unit": "Pieces",
+      "price": 45,
+      "minimum": 100
+    },
+    {
+      "id": 6,
+      "name": "P Sand",
+      "category": "Aggregates",
+      "quantity": 20,
+      "unit": "Tonnes",
+      "price": 1600,
+      "minimum": 5
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1004",
+      "customerId": 4,
+      "customer": "Nishanth",
+      "date": "2026-12-07",
+      "time": "19:11:48",
+      "items": 450,
+      "lines": [
+        {
+          "productId": 5,
+          "productName": "Solid Concrete Blocks",
+          "quantity": 450,
+          "unitPrice": 45,
+          "cost": 0
+        }
+      ],
+      "subtotal": 20250,
+      "deliveryCharge": 500,
+      "discount": 0,
+      "amount": 20750,
+      "status": "Delivered",
+      "paid": 20750,
+      "address": "sadaramangala",
+      "vehicleNote": "Tractor"
+    },
+    {
+      "id": "ORD-1001",
+      "customer": "Ramesh Constructions",
+      "date": "2026-10-10",
+      "items": 3,
+      "amount": 18500,
+      "status": "Delivered",
+      "customerId": 1,
+      "paid": 18500
+    },
+    {
+      "id": "ORD-1002",
+      "customer": "Mahesh Builders",
+      "date": "2026-10-10",
+      "items": 2,
+      "amount": 12400,
+      "status": "Delivered",
+      "customerId": 2,
+      "paid": 12400
+    },
+    {
+      "id": "ORD-1003",
+      "customer": "Prakash Traders",
+      "date": "2026-10-09",
+      "items": 4,
+      "amount": 25600,
+      "status": "Delivered",
+      "customerId": 3,
+      "paid": 25600
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Ramesh Constructions",
+      "phone": "",
+      "location": "Bengaluru"
+    },
+    {
+      "id": 2,
+      "name": "Mahesh Builders",
+      "phone": "",
+      "location": "Whitefield"
+    },
+    {
+      "id": 3,
+      "name": "Prakash Traders",
+      "phone": "",
+      "location": "Kadugodi"
+    },
+    {
+      "id": 4,
+      "name": "Nishanth",
+      "phone": "",
+      "location": "HSR"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": 1,
+      "name": "ABC Building Materials",
+      "contact": "",
+      "phone": "",
+      "materials": "Cement, Blocks"
+    },
+    {
+      "id": 2,
+      "name": "Bengaluru Brick Suppliers",
+      "contact": "",
+      "phone": "",
+      "materials": "Bricks"
+    }
+  ],
+  "settings": {
+    "name": "SRI MARUTHI ENTERPRISES",
+    "location": "Sadaramangala, Bengaluru",
+    "phone": "",
+    "gstNumber": "",
+    "gstEnabled": false,
+    "lowStockDefault": 10,
+    "invoicePrefix": "INV"
+  },
+  "nextProductId": 7,
+  "nextCustomerId": 5,
+  "nextSupplierId": 3,
+  "nextOrderNumber": 1005,
+  "payments": [
+    {
+      "id": 1796650930154.8928,
+      "orderId": "ORD-1004",
+      "amount": 1000,
+      "method": "Cash",
+      "date": "2026-12-07"
+    },
+    {
+      "id": 1796650936981.4436,
+      "orderId": "ORD-1004",
+      "amount": 19750,
+      "method": "Cash",
+      "date": "2026-12-07"
+    }
+  ],
+  "movements": [
+    {
+      "id": 1796650774134.5422,
+      "productId": 1,
+      "productName": "Red Clay Bricks",
+      "direction": "in",
+      "quantity": 2,
+      "reason": "Purchase",
+      "date": "2026-12-07T13:39:34.135Z"
+    },
+    {
+      "id": 1796650779462.3909,
+      "productId": 1,
+      "productName": "Red Clay Bricks",
+      "direction": "in",
+      "quantity": 8,
+      "reason": "Purchase",
+      "date": "2026-12-07T13:39:39.462Z"
+    },
+    {
+      "id": 1796650908146.3894,
+      "productId": 5,
+      "productName": "Solid Concrete Blocks",
+      "direction": "out",
+      "quantity": 450,
+      "date": "2026-12-07T13:41:48.146Z",
+      "reason": "Order created"
+    }
+  ]
+}
